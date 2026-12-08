@@ -1,9 +1,9 @@
 cask "nearo" do
   arch arm: "AppleSilicon", intel: "Intel"
 
-  version "1.2.2"
-  sha256 arm:   "a67a4aa2a86105b8206a8eb5ad0652d67e4947cd461b46199efc4e861ff7ed8f",
-         intel: "38e504ae5baf4ed611dc45bb68ebaa46632b88fc0866bfb8531e10c7871e47cf"
+  version "1.3.1"
+  sha256 arm:   "e9ac9a16a92515d30d67804362fe94e8b3b5ce2db9a3e78ba92208278fb3fe10",
+         intel: "5827d73fdefcc8752f3d3cc95722ded419b7eea8a04de18224048788bf12e12e"
 
   url "https://github.com/anwarulislam/nearo/releases/download/v#{version}/Nearo-#{arch}.dmg"
   name "Nearo"
