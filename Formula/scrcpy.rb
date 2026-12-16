@@ -1,10 +1,12 @@
 class Scrcpy < Formula
-  desc "Mirror Android with optional in-window navigation buttons"
+  desc "Display and control your Android device"
   homepage "https://github.com/anwarulislam/scrcpy"
-  url "https://github.com/anwarulislam/scrcpy/releases/download/v5.1-nav.2/scrcpy-macos-arm64.tar.gz"
-  version "5.1-nav.2"
-  sha256 "a8993f2c1a05f3e6ce108564778b3febbcb246b82f96d1ceeb846f4ecef6ba39"
+  url "https://github.com/anwarulislam/scrcpy/releases/download/v5.1/scrcpy-macos-aarch64-v5.1.tar.gz"
+  version "5.1"
+  sha256 "5ccb2ecb900cc450a20dec05374ebac79fcdbb054ffb1ed2222731cf92bd32ca"
   license "Apache-2.0"
+  # The previous fork release used a suffix that sorts above 5.1.
+  version_scheme 1
 
   depends_on arch: :arm64
   depends_on "ffmpeg"
@@ -13,24 +15,44 @@ class Scrcpy < Formula
   depends_on "sdl3"
 
   def install
-    odie "This binary requires /opt/homebrew" unless HOMEBREW_PREFIX.to_s == "/opt/homebrew"
+    odie "This build requires /opt/homebrew" unless HOMEBREW_PREFIX.to_s == "/opt/homebrew"
 
-    libexec.install "scrcpy", "scrcpy-server", "scrcpy.png", "disconnected.png"
-    bin.install_symlink libexec/"scrcpy"
-    man1.install "scrcpy.1"
-    zsh_completion.install "_scrcpy"
-    bash_completion.install "scrcpy.bash" => "scrcpy"
+    # Staged with Meson using the standard Homebrew prefix and prebuilt server.
+    prefix.install "bin", "share"
   end
 
   def caveats
     <<~EOS
-      Run scrcpy --navbar to show Recents, Home and Back.
-      If adb is missing, run brew install --cask android-platform-tools.
+      At runtime, adb must be accessible from your PATH.
+      You can install it with brew install --cask android-platform-tools.
     EOS
   end
 
   test do
     assert_match "--navbar", shell_output("#{bin}/scrcpy --help")
-    assert_path_exists libexec/"scrcpy-server"
+    assert_path_exists share/"scrcpy/scrcpy-server"
+    assert_path_exists share/"icons/hicolor/256x256/apps/scrcpy.png"
+
+    # Check PATH lookup without ADB or an Android device.
+    (testpath/"adb").write <<~SH
+      #!/bin/sh
+      echo "$@" >> "#{testpath}/adb.log"
+      if [ "$1" = "devices" ]; then
+        echo "List of devices attached"
+        echo "test-device  device product:test model:test device:test transport_id:1"
+      fi
+      if [ "$3" = "reverse" ]; then
+        exit 42
+      fi
+    SH
+    (testpath/"adb").chmod 0755
+    ENV.delete "ADB"
+    ENV.delete "SCRCPY_SERVER_PATH"
+    ENV.prepend_path "PATH", testpath
+    shell_output("#{bin}/scrcpy --no-window --record=file.mp4 -p 1337 2>&1", 1)
+    log = (testpath/"adb.log").read
+    assert_match "start-server", log
+    assert_match "push #{share}/scrcpy/scrcpy-server", log
+    assert_match "tcp:1337", log
   end
 end
