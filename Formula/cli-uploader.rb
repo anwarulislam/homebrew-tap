@@ -1,29 +1,29 @@
 class CliUploader < Formula
   desc "Upload and schedule YouTube videos and Shorts from the terminal"
   homepage "https://anwar.bd/cli-uploader/"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     on_arm do
       url "https://github.com/anwarulislam/cli-uploader/releases/download/v#{version}/cli-uploader-darwin-arm64.tar.gz"
-      sha256 "27e6393cee23d57e8b90bc6b4d0da66f2c492aebccef7c3c739b1fde40e3359b"
+      sha256 "3d42c1c9d8f39acf5faf0c5496bf57f50f37949a1287fcaf0a3213c2d04b4751"
     end
 
     on_intel do
       url "https://github.com/anwarulislam/cli-uploader/releases/download/v#{version}/cli-uploader-darwin-amd64.tar.gz"
-      sha256 "c0ef5086976ae3be9be85c6f41fe54c88cbca56c7df884cb14518d4e670b19ed"
+      sha256 "4b4482f4311fda205c8c6d4f6a4e3e46a5848ffdefd9c2680920aba38d022ce5"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/anwarulislam/cli-uploader/releases/download/v#{version}/cli-uploader-linux-arm64.tar.gz"
-      sha256 "c047607e7521ddc13df67ca200b3a49abd07da6b4181252683891588568339b4"
+      sha256 "c35afb888e637c02c07ff54065df14715f54f04e7d61169651f55fe6497fef4d"
     end
 
     on_intel do
       url "https://github.com/anwarulislam/cli-uploader/releases/download/v#{version}/cli-uploader-linux-amd64.tar.gz"
-      sha256 "78be7151a3171e7cdfa9437992efc4d4475588a32d76979e7a67e43fcbd9cede"
+      sha256 "82d7b1887883fe4b99d4729733fcd587d23a2a73db782f329baafe38c568b307"
     end
   end
 
