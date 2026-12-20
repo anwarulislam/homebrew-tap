@@ -1,5 +1,5 @@
 class CliUploader < Formula
-  desc "Upload and schedule YouTube videos and Shorts from the terminal"
+  desc "Upload and schedule videos on YouTube and Facebook Pages"
   homepage "https://anwar.bd/cli-uploader/"
   version "0.5.0"
 
