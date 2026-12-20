@@ -2,7 +2,7 @@
 
 ## cli-uploader
 
-[Upload and schedule videos on YouTube and Facebook Pages from the terminal](https://anwar.bd/cli-uploader/). The packages use the standalone executables from [GitHub Releases](https://github.com/anwarulislam/cli-uploader/releases/latest).
+[Publish videos to YouTube, Facebook Pages and Instagram Reels from the terminal](https://anwar.bd/cli-uploader/). The packages use the standalone executables from [GitHub Releases](https://github.com/anwarulislam/cli-uploader/releases/latest).
 
 ### macOS and Linux
 

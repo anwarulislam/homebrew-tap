@@ -1,29 +1,29 @@
 class CliUploader < Formula
-  desc "Upload and schedule videos on YouTube and Facebook Pages"
+  desc "Publish videos to YouTube, Facebook Pages and Instagram Reels"
   homepage "https://anwar.bd/cli-uploader/"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     on_arm do
       url "https://github.com/anwarulislam/cli-uploader/releases/download/v#{version}/cli-uploader-darwin-arm64.tar.gz"
-      sha256 "3d42c1c9d8f39acf5faf0c5496bf57f50f37949a1287fcaf0a3213c2d04b4751"
+      sha256 "c15c14ddd63025b46dab2dd6cda19d59bf927cb94c65502be41549c9e637abb6"
     end
 
     on_intel do
       url "https://github.com/anwarulislam/cli-uploader/releases/download/v#{version}/cli-uploader-darwin-amd64.tar.gz"
-      sha256 "4b4482f4311fda205c8c6d4f6a4e3e46a5848ffdefd9c2680920aba38d022ce5"
+      sha256 "506047c6c5388b009d264048ecf830a4fcc38ae54d776cb2d9dd1b1c5b24391f"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/anwarulislam/cli-uploader/releases/download/v#{version}/cli-uploader-linux-arm64.tar.gz"
-      sha256 "c35afb888e637c02c07ff54065df14715f54f04e7d61169651f55fe6497fef4d"
+      sha256 "79876a0a2e6c429be7abfce35e4d696c22216015aeb9ffb1c7f4033899102ea0"
     end
 
     on_intel do
       url "https://github.com/anwarulislam/cli-uploader/releases/download/v#{version}/cli-uploader-linux-amd64.tar.gz"
-      sha256 "82d7b1887883fe4b99d4729733fcd587d23a2a73db782f329baafe38c568b307"
+      sha256 "c72be55392bb9cc07edf44464b6ee9de2ae5a0aede424ddad03e94d1619d7d0d"
     end
   end
 

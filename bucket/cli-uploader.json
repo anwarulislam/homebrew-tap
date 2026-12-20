@@ -1,16 +1,16 @@
 {
-    "version": "0.5.0",
-    "description": "Upload and schedule videos on YouTube and Facebook Pages",
+    "version": "0.6.0",
+    "description": "Publish videos to YouTube, Facebook Pages and Instagram Reels",
     "homepage": "https://anwar.bd/cli-uploader/",
     "license": "Unknown",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/anwarulislam/cli-uploader/releases/download/v0.5.0/cli-uploader-windows-amd64.zip",
-            "hash": "ebea8d98762eb7331cc4e755cf255d8bc55d581be71c4d36b719ba760acec230"
+            "url": "https://github.com/anwarulislam/cli-uploader/releases/download/v0.6.0/cli-uploader-windows-amd64.zip",
+            "hash": "d2fd59170ada4e4e30c9df0abcc2fe412fde7ea523c2d2baa5206f5a0cbfe346"
         },
         "arm64": {
-            "url": "https://github.com/anwarulislam/cli-uploader/releases/download/v0.5.0/cli-uploader-windows-arm64.zip",
-            "hash": "1bb39b719db32cf77a4d17014c473d7afefc219ec73e71cd4cd680a27d1e042c"
+            "url": "https://github.com/anwarulislam/cli-uploader/releases/download/v0.6.0/cli-uploader-windows-arm64.zip",
+            "hash": "6ba5c8081de98a3552c9667ce80172780c87606e0f933b053e9d1f5756e150fe"
         }
     },
     "bin": "cli-uploader.exe"
