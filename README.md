@@ -1,4 +1,27 @@
-# Nearo for Homebrew
+# Homebrew tap and Scoop bucket
+
+## cli-uploader
+
+[Upload and schedule YouTube videos from the terminal](https://anwar.bd/cli-uploader/). The packages use the standalone executables from [GitHub Releases](https://github.com/anwarulislam/cli-uploader/releases/latest).
+
+### macOS and Linux
+
+```sh
+brew install anwarulislam/tap/cli-uploader
+```
+
+If Homebrew requires approval, review [the formula](Formula/cli-uploader.rb) and run `brew trust --formula anwarulislam/tap/cli-uploader` first.
+
+### Windows
+
+```powershell
+scoop bucket add anwarulislam https://github.com/anwarulislam/homebrew-tap
+scoop install anwarulislam/cli-uploader
+```
+
+The **Sync stable cli-uploader release** workflow checks every six hours and supports manual dispatch. It requires all six ZIP files and pins the GitHub SHA-256 digest of each download.
+
+## Nearo for Homebrew
 
 Install Nearo on macOS 15 or later with [Homebrew](https://brew.sh/).
 

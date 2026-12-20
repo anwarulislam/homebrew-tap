@@ -1,0 +1,17 @@
+{
+    "version": "0.3.0",
+    "description": "Upload and schedule YouTube videos and Shorts from the terminal",
+    "homepage": "https://anwar.bd/cli-uploader/",
+    "license": "Unknown",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/anwarulislam/cli-uploader/releases/download/v0.3.0/cli-uploader-windows-amd64.zip",
+            "hash": "5fd2e8c070c45fefcc92f7e5cca015c75a25d44186705dbf4dba706d3d5e4f28"
+        },
+        "arm64": {
+            "url": "https://github.com/anwarulislam/cli-uploader/releases/download/v0.3.0/cli-uploader-windows-arm64.zip",
+            "hash": "9b8810db4816f45d51d149585f2982995cda385690a88eb5e1768235fba4438a"
+        }
+    },
+    "bin": "cli-uploader.exe"
+}
