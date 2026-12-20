@@ -18,7 +18,8 @@ assets = {asset["name"]: asset for asset in release["assets"]}
 
 
 def package(platform, arch):
-    name = f"cli-uploader-{platform}-{arch}.zip"
+    ext = "zip" if platform == "windows" or tag == "v0.3.0" else "tar.gz"
+    name = f"cli-uploader-{platform}-{arch}.{ext}"
     url = f"{base}/{tag}/{name}"
     asset = assets[name]
     digest = asset.get("digest") or ""
@@ -37,8 +38,9 @@ for os_name, platform in [("macos", "darwin"), ("linux", "linux")]:
     formula += f"\n  on_{os_name} do\n"
     for cpu, arch in [("arm", "arm64"), ("intel", "amd64")]:
         asset = package(platform, arch)
+        formula_url = asset["url"].replace(f"/{tag}/", "/v#{version}/")
         formula += f'''    on_{cpu} do
-      url "{base}/v#{{version}}/cli-uploader-{platform}-{arch}.zip"
+      url "{formula_url}"
       sha256 "{asset['hash']}"
     end
 '''

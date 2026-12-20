@@ -19,7 +19,7 @@ scoop bucket add anwarulislam https://github.com/anwarulislam/homebrew-tap
 scoop install anwarulislam/cli-uploader
 ```
 
-The **Sync stable cli-uploader release** workflow checks every six hours and supports manual dispatch. It requires all six ZIP files and pins the GitHub SHA-256 digest of each download.
+The **Sync stable cli-uploader release** workflow checks every six hours and supports manual dispatch. It requires four macOS and Linux tarballs and two Windows ZIP files and pins the GitHub SHA-256 digest of each download.
 
 ## Nearo for Homebrew
 
