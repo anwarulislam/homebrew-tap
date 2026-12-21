@@ -1,16 +1,16 @@
 {
-    "version": "0.6.0",
-    "description": "Publish videos to YouTube, Facebook Pages and Instagram Reels",
+    "version": "0.7.0",
+    "description": "Upload to YouTube, Facebook Pages, Instagram Reels and TikTok drafts",
     "homepage": "https://anwar.bd/cli-uploader/",
     "license": "Unknown",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/anwarulislam/cli-uploader/releases/download/v0.6.0/cli-uploader-windows-amd64.zip",
-            "hash": "d2fd59170ada4e4e30c9df0abcc2fe412fde7ea523c2d2baa5206f5a0cbfe346"
+            "url": "https://github.com/anwarulislam/cli-uploader/releases/download/v0.7.0/cli-uploader-windows-amd64.zip",
+            "hash": "fa6e0d9c3919e0316525153c5f3c498cec861b8d24924463ac056284033d97fa"
         },
         "arm64": {
-            "url": "https://github.com/anwarulislam/cli-uploader/releases/download/v0.6.0/cli-uploader-windows-arm64.zip",
-            "hash": "6ba5c8081de98a3552c9667ce80172780c87606e0f933b053e9d1f5756e150fe"
+            "url": "https://github.com/anwarulislam/cli-uploader/releases/download/v0.7.0/cli-uploader-windows-arm64.zip",
+            "hash": "20afc395fbc2976b4b4f50cf997dad5021a425ae0e85c9e2051e3bfe40481480"
         }
     },
     "bin": "cli-uploader.exe"

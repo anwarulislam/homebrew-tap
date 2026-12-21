@@ -2,7 +2,7 @@
 
 ## cli-uploader
 
-[Publish videos to YouTube, Facebook Pages and Instagram Reels from the terminal](https://anwar.bd/cli-uploader/). The packages use the standalone executables from [GitHub Releases](https://github.com/anwarulislam/cli-uploader/releases/latest).
+[Upload to YouTube, Facebook Pages, Instagram Reels and TikTok drafts from the terminal](https://anwar.bd/cli-uploader/). The packages use the standalone executables from [GitHub Releases](https://github.com/anwarulislam/cli-uploader/releases/latest).
 
 ### macOS and Linux
 

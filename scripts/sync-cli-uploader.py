@@ -14,7 +14,7 @@ if release["draft"] or release["prerelease"] or not re.fullmatch(r"v[0-9]+\.[0-9
 version = tag[1:]
 base = "https://github.com/anwarulislam/cli-uploader/releases/download"
 homepage = "https://anwar.bd/cli-uploader/"
-description = "Publish videos to YouTube, Facebook Pages and Instagram Reels"
+description = "Upload to YouTube, Facebook Pages, Instagram Reels and TikTok drafts"
 assets = {asset["name"]: asset for asset in release["assets"]}
 
 
